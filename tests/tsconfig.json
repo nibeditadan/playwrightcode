@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "types": [
+            "node",
+            "office-js"
+        ]
+    },
+    "module": "commonjs"
+}

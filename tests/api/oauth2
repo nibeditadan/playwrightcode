@@ -1,0 +1,22 @@
+import { test, expect } from '@playwright/test';
+import OAuth from 'oauth-1.0a';
+
+
+const requestData = {
+    url: 'https://api.example.com/orders',
+    method: 'POST',
+    data: {
+        orderId: '123',
+        amount: '100',
+    },
+};
+
+const authData = OAuth.authorize(requestData, token);
+
+const response = await apiContext.post(requestData.url, {
+    headers: {
+        ...oauth.toHeader(authData),
+        'Content-Type': 'application/json',
+    },
+    data: requestData.data,
+});

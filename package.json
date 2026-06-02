@@ -1,0 +1,26 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./tests",
+  "compilerOptions": {
+    "module": "CommonJS"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.0",
+    "@types/nodemailer": "^8.0.0",
+    "@types/office-js": "^1.0.591",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^8.0.7",
+    "oauth-1.0a": "^2.2.6"
+  }
+}
