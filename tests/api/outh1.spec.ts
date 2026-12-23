@@ -6,7 +6,7 @@ test('OAuth1 Postman Echo', async () => {
     const oauth = new OAuth({
         consumer: {
             key: 'RKCGzna7bv9YD57c',
-            secret: 'D+EdQ-gs$-%@2Nu7',
+            secret: 'D+E%@2Nu7',
         },
         signature_method: 'HMAC-SHA1',
         hash_function(baseString: string, key: string) {
