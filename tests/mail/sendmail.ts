@@ -7,7 +7,7 @@ export async function mailSend(content: String) {
         host: "smtp.zoho.in",
         auth: {
             user: "nibeditadan@zohomail.in", // your email
-            pass: "FlyingMachine12!" // the app password you generated, paste without spaces
+            pass: "XXXXXXXX" // the app password you generated, paste without spaces
         },
         secure: true,
         port: 465
